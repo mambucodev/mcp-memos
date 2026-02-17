@@ -1,10 +1,10 @@
 {
   "name": "mcp-memos",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for interacting with a self-hosted Memos instance",
   "type": "module",
   "bin": {
-    "mcp-memos": "./build/index.js"
+    "mcp-memos": "build/index.js"
   },
   "files": [
     "build"
