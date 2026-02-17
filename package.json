@@ -1,0 +1,44 @@
+{
+  "name": "mcp-memos",
+  "version": "0.1.0",
+  "description": "MCP server for interacting with a self-hosted Memos instance",
+  "type": "module",
+  "bin": {
+    "mcp-memos": "./build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "dev": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "memos",
+    "usememos",
+    "notes",
+    "knowledge-management",
+    "model-context-protocol",
+    "claude",
+    "ai"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mambucodev/mcp-memos.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mambucodev/mcp-memos/issues"
+  },
+  "homepage": "https://github.com/mambucodev/mcp-memos#readme",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
